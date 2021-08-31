@@ -23,8 +23,17 @@ so i guess it's a story about renewable energy and the folly of continuing to us
 - [kids on bikes](https://static1.squarespace.com/static/54148cdae4b05a3412bfa19b/t/5ade659e70a6ad52326cbbd8/1524524449213/Appendix-A-Final-01-19-18.pdf)
 - [fiasco-style](https://rpgcharacters.files.wordpress.com/2014/04/totally-not-a-dnd-fiasco.pdf)
 
-### world
+### maps
 
 - [overworld](https://www.reddit.com/r/worldbuilding/comments/j7b690/d6_quick_build_for_world_building/)
   - roll sloppily on a piece of paper and draw the map around where the dice land
 - [towns & other](https://watabou.itch.io/)
+- [regions](https://watabou.itch.io/perilous-shores)
+- [cities/towns](https://watabou.itch.io/medieval-fantasy-city-generator)
+- [villages](https://watabou.itch.io/village-generator)
+- [buildings/dungeons](https://watabou.itch.io/one-page-dungeon)
+
+### writing
+
+- [runes](https://watabou.itch.io/rune-generator)
+- [sigils](https://watabou.itch.io/sigil-generator)
